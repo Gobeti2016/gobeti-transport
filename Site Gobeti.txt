@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gobeti Transport Sàrl</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+/* HEADER */
+header {
+    background: #0a2540;
+    color: white;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+header img {
+    width: 60px;
+}
+
+/* NAV */
+nav {
+    background: #163a5f;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    background: url('33853DD2-F03B-4BE6-8602-E7C2506D86A3.jpeg') center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+/* SECTIONS */
+section {
+    padding: 40px 20px;
+}
+
+.services {
+    background: #f4f4f4;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 12px;
+    font-size: 16px;
+}
+
+button {
+    background: #ff6600;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* MAP */
+iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+}
+
+/* FOOTER */
+footer {
+    background: #0a2540;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* MOBILE + DESKTOP */
+@media (min-width: 768px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="https://cdn-icons-png.flaticon.com/512/743/743922.png">
+    <div>
+        <h1>Gobeti Transport Sàrl</h1>
+        <p>Transport rapide & fiable</p>
+    </div>
+</header>
+
+<nav>
+    <a href="#services">Services</a>
+    <a href="#photos">Nos camions</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Transport professionnel en Suisse & Europe</h2>
+</section>
+
+<section id="services" class="services">
+    <h2>Nos services</h2>
+    <ul>
+        <li>Transport de marchandises</li>
+        <li>Livraison express</li>
+        <li>Transport international</li>
+    </ul>
+</section>
+
+<section id="photos">
+    <h2>Notre flotte</h2>
+    <div class="gallery">
+        <img src="camion1.jpeg">
+        <img src="camion2.jpeg">
+        <img src="camion3.jpeg">
+        <img src="camion4.jpeg">
+        <img src="logo.png">
+    </div>
+</section>
+
+<section>
+    <h2>Localisation</h2>
+    <iframe src="https://maps.google.com/maps?q=Neuchatel&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p><strong>Téléphone :</strong> 078 908 92 75</p>
+    <p><strong>Email :</strong> Gobeti.transport@bluewin.ch</p>
+
+    <!-- FORMULAIRE QUI FONCTIONNE -->
+    <form action="https://formspree.io/f/TON_ID_ICI" method="POST">
+        <input type="text" name="name" placeholder="Votre nom" required>
+        <input type="email" name="email" placeholder="Votre email" required>
+        <textarea name="message" placeholder="Votre message" required></textarea>
+        <button type="submit">Envoyer</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Gobeti Transport Sàrl</p>
+</footer>
+
+</body>
+</html>
